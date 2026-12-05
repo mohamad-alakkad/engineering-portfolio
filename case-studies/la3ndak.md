@@ -28,4 +28,6 @@ The diagram shows how the roles relate, not production infrastructure. Using a s
 
 The project had **41 automated tests and 4 end-to-end scenarios**. The most useful check was whether a new order could make it from the customer interface to the people responsible for fulfilling it, with the right status along the way.
 
+For the housing delivery workflow, I also checked the acceptance flow against an anonymized copy of production data. This exercised realistic order states without using customer details in the test material.
+
 The **150-order figure** refers to orders received in the first 14 days. It does not represent revenue or completed deliveries. Product code, customer information, and raw operational records are not public.
